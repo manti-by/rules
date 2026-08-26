@@ -26,3 +26,4 @@ See `PPAY-10325-repo-ruleset-testing.md` in the
 [`clincard-development`](https://github.com/Greenphire/clincard-development)
 repo for the full setup steps and the nine test cases (TC-01…TC-09) exercised
 against this repo.
+TC-02: clean PR test 1787751824
