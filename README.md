@@ -28,3 +28,4 @@ repo for the full setup steps and the nine test cases (TC-01…TC-09) exercised
 against this repo.
 TC-02: clean PR test 1787751824
 TC-03: unresolved thread test 1787751863
+TC-05: author resolves reviewer thread test 1787753292
