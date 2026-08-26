@@ -30,3 +30,4 @@ TC-02: clean PR test 1787751824
 TC-03: unresolved thread test 1787751863
 TC-05: author resolves reviewer thread test 1787753292
 TC-06: admin bypass test 1787753401
+TC-07: approval required test 1787753483
